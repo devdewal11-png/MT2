@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopSmart</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: #dceaf5;
+}
+
+header {
+    background: #102f54;
+    color: white;
+    padding: 15px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #183653;
+    color: white;
+    padding: 15px;
+}
+
+input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: #245581;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #16436b;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+button {
+    background: #e8ae00;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.bags {
+    display: flex;
+    gap: 20px;
+}
+
+.bag {
+    width: 60px;
+    height: 85px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.bag:before {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    border: 4px solid #263d50;
+    border-bottom: none;
+    border-radius: 20px 20px 0 0;
+    top: -20px;
+    left: 15px;
+}
+
+.bag1 { background: orange; }
+.bag2 { background: teal; height: 100px; }
+.bag3 { background: tomato; }
+
+@media(max-width: 600px) {
+    .navbar, .hero, nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        text-align: center;
+    }
+
+    input {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>ShopSmart</header>
+
+<div class="navbar">
+    <b>🛍 ShopSmart</b>
+    <input type="text" placeholder="Search products...">
+    <span>🛒 Cart | ♡</span>
+</div>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Categories</a>
+    <a href="#">About Us</a>
+    <a href="#">Contact Us</a>
+</nav>
+
+<div class="hero">
+    <div>
+        <h1>Shop Smart.<br>Live Better.</h1>
+        <p>Discover products for everyday life.</p>
+        <button>Shop Now</button>
+    </div>
+
+    <div class="bags">
+        <div class="bag bag1"></div>
+        <div class="bag bag2"></div>
+        <div class="bag bag3"></div>
+    </div>
+</div>
+
+</body>
+</html>
